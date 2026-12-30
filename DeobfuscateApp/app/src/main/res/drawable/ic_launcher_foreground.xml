@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simplified geometric grid representing image unscrambling -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30h20v20h-20zM58,30h20v20h-20zM30,58h20v20h-20z" />
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M58,58h20v20h-20z" />
+    <path
+        android:fillColor="#0F4C81"
+        android:pathData="M43,39h10v4h-10zM39,43v10h4v-10z" />
+</vector>
